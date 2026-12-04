@@ -1,0 +1,19 @@
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.category-card {
+  diplay: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  min-height: 200px;
+
+  background-color: var(--background-color);
+  border: 1px solid #b8c2cc;
+  border-radius: 10px;
+  padding: 20px;
+}

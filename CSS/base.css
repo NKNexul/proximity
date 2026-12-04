@@ -1,0 +1,71 @@
+/* =================================
+   PROXIMITY - BASE STYLES
+================================= */
+
+/* GLOBAL RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =================================
+   COLOUR SYSTEM
+================================= */
+
+:root {
+  --primary-color: #123b5d;
+  --secondary-color: #007bff;
+  --accent-color: #ffc107;
+
+  --background-color: #ffffff;
+  --surface-color: #f5f7fa;
+
+  --text-color: #212529;
+  --muted-text: #6c757d;
+
+  --success-color: #198754;
+  --border-color: #dee2e6;
+}
+
+/* =================================
+   TYPOGRAPHY
+================================= */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--background-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+  color: var(--primary-color);
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+a {
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+/* =================================
+   GLOBAL CONTAINER
+================================= */
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}

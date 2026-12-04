@@ -1,0 +1,42 @@
+/* =================================
+   PROXIMITY - PAGE LAYOUT
+================================= */
+
+/* MAIN CONTENT */
+
+main {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* GENERAL SECTION LAYOUT */
+
+section {
+  width: 100%;
+  padding: 60px 0;
+}
+
+/* SECTION BACKGROUNDS */
+
+#hero-section,
+#explore-countries,
+#footer {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+}
+
+#search-opportunity,
+#featured-opportunities,
+#personalized-opportunities {
+  background-color: var(--background-color);
+}
+
+#categories,
+#closing-soon,
+#for-organizations {
+  background-color: var(--surface-color);
+}
+
+footer {
+  padding: 40px 0;
+}

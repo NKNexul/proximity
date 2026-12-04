@@ -10,6 +10,24 @@
     />
 
     <title>PROXIMITY | Opportunities Within Reach</title>
+    <!-- MAIN STYLESHEETS -->
+    <link rel="stylesheet" href="CSS/base.css" />
+    <link rel="stylesheet" href="CSS/layout.css" />
+
+    <!-- COMPONENT STYLESHEETS -->
+    <link rel="stylesheet" href="CSS/components/navigation.css" />
+    <link rel="stylesheet" href="CSS/components/buttons.css" />
+    <link rel="stylesheet" href="CSS/components/forms.css" />
+
+    <!-- CARD STYLESHEETS -->
+    <link rel="stylesheet" href="CSS/cards/category-cards.css" />
+    <link rel="stylesheet" href="CSS/cards/opportunity-cards.css" />
+    <link rel="stylesheet" href="CSS/cards/country-cards.css" />
+    <link rel="stylesheet" href="CSS/cards/organization-cards.css" />
+    <link rel="stylesheet" href="CSS/cards/personalized-cards.css" />
+
+    <!-- RESPONSIVE STYLESHEET -->
+    <link rel="stylesheet" href="CSS/responsive.css" />
   </head>
 
   <body>
@@ -35,347 +53,370 @@
     <main>
       <!-- HERO SECTION -->
       <section id="hero-section">
-        <p>YOUR FUTURE STARTS HERE</p>
+        <div class="container">
+          <p>YOUR FUTURE STARTS HERE</p>
 
-        <h2>Discover Opportunities. Unlock Your Potential</h2>
+          <h2>Discover Opportunities. Unlock Your Potential</h2>
 
-        <p>
-          Explore scholarships, internships, jobs, competitions, hackathons,
-          fellowships and more—all in one place. PROXIMITY connects you with
-          opportunities to learn, grow, innovate and achieve your ambitions.
-        </p>
+          <p>
+            Explore scholarships, internships, jobs, competitions, hackathons,
+            fellowships and more—all in one place. PROXIMITY connects you with
+            opportunities to learn, grow, innovate and achieve your ambitions.
+          </p>
 
-        <a href="#featured-opportunities">Explore Opportunities</a>
-        <a href="#for-organizations">Learn More</a>
+          <a href="#featured-opportunities">Explore Opportunities</a>
+          <a href="#for-organizations">Learn More</a>
+        </div>
       </section>
 
       <!-- SEARCH SECTION -->
       <section id="search-opportunity">
-        <h2>Find Your Next Opportunity</h2>
+        <div class="container">
+          <h2>Find Your Next Opportunity</h2>
 
-        <form>
-          <label for="search-bar">Search</label>
+          <form>
+            <label for="search-bar">Search</label>
 
-          <input
-            id="search-bar"
-            name="opportunity-search"
-            type="search"
-            placeholder="Search opportunities, organizations, and more"
-          />
+            <input
+              id="search-bar"
+              name="opportunity-search"
+              type="search"
+              placeholder="Search opportunities, organizations, and more"
+            />
 
-          <button type="submit">Search</button>
-        </form>
+            <button type="submit">Search</button>
+          </form>
 
-        <p>
-          Discover scholarships, jobs, internships and other opportunities that
-          match your ambitions.
-        </p>
+          <p>
+            Discover scholarships, jobs, internships and other opportunities
+            that match your ambitions.
+          </p>
+        </div>
       </section>
 
       <!-- CATEGORIES SECTION -->
       <section id="categories">
-        <h2>Explore Opportunities by Category</h2>
+        <div class="container">
+          <h2>Explore Opportunities by Category</h2>
 
-        <div class="category-grid">
-          <article class="category-card">
-            <h3>Education & Scholarships</h3>
-            <p>Find scholarships to support your education and career goals.</p>
-            <a href="#">Explore Scholarships</a>
-          </article>
+          <div class="category-grid">
+            <article class="category-card">
+              <h3>Education & Scholarships</h3>
+              <p>
+                Find scholarships to support your education and career goals.
+              </p>
+              <a href="#">Explore Scholarships</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Internships & Graduate Programmes</h3>
-            <p>Gain hands-on experience and build your professional network.</p>
-            <a href="#">Explore Internships</a>
-          </article>
+            <article class="category-card">
+              <h3>Internships & Graduate Programmes</h3>
+              <p>
+                Gain hands-on experience and build your professional network.
+              </p>
+              <a href="#">Explore Internships</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Jobs & Careers</h3>
-            <p>
-              Discover job opportunities that align with your skills and
-              interests.
-            </p>
-            <a href="#">Explore Jobs</a>
-          </article>
+            <article class="category-card">
+              <h3>Jobs & Careers</h3>
+              <p>
+                Discover job opportunities that align with your skills and
+                interests.
+              </p>
+              <a href="#">Explore Jobs</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Technology & STEM</h3>
-            <p>
-              Explore opportunities in science, technology, engineering,
-              mathematics, robotics, artificial intelligence and emerging
-              technologies.
-            </p>
-            <a href="#">Explore STEM Opportunities</a>
-          </article>
+            <article class="category-card">
+              <h3>Technology & STEM</h3>
+              <p>
+                Explore opportunities in science, technology, engineering,
+                mathematics, robotics, artificial intelligence and emerging
+                technologies.
+              </p>
+              <a href="#">Explore STEM Opportunities</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Competitions & Hackathons</h3>
-            <p>
-              Participate in competitions and hackathons, showcase your talents,
-              collaborate with others and develop innovative solutions.
-            </p>
-            <a href="#">Explore Competitions & Hackathons</a>
-          </article>
+            <article class="category-card">
+              <h3>Competitions & Hackathons</h3>
+              <p>
+                Participate in competitions and hackathons, showcase your
+                talents, collaborate with others and develop innovative
+                solutions.
+              </p>
+              <a href="#">Explore Competitions & Hackathons</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Entrepreneurship & Startups</h3>
-            <p>
-              Discover startup programmes, business competitions, accelerator
-              programmes, mentorship and entrepreneurial opportunities.
-            </p>
-            <a href="#">Explore Entrepreneurship</a>
-          </article>
+            <article class="category-card">
+              <h3>Entrepreneurship & Startups</h3>
+              <p>
+                Discover startup programmes, business competitions, accelerator
+                programmes, mentorship and entrepreneurial opportunities.
+              </p>
+              <a href="#">Explore Entrepreneurship</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Grants & Funding</h3>
-            <p>
-              Find grants and funding opportunities to support your projects and
-              initiatives.
-            </p>
-            <a href="#">Explore Grants & Funding</a>
-          </article>
+            <article class="category-card">
+              <h3>Grants & Funding</h3>
+              <p>
+                Find grants and funding opportunities to support your projects
+                and initiatives.
+              </p>
+              <a href="#">Explore Grants & Funding</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Fellowships & Leadership Programmes</h3>
-            <p>
-              Apply for fellowships to gain mentorship, funding and career
-              development opportunities.
-            </p>
-            <a href="#">Explore Fellowships</a>
-          </article>
+            <article class="category-card">
+              <h3>Fellowships & Leadership Programmes</h3>
+              <p>
+                Apply for fellowships to gain mentorship, funding and career
+                development opportunities.
+              </p>
+              <a href="#">Explore Fellowships</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Online Courses & Certifications</h3>
-            <p>
-              Enhance your skills and knowledge with our selection of online
-              courses and certifications.
-            </p>
-            <a href="#">Explore Courses</a>
-          </article>
+            <article class="category-card">
+              <h3>Online Courses & Certifications</h3>
+              <p>
+                Enhance your skills and knowledge with our selection of online
+                courses and certifications.
+              </p>
+              <a href="#">Explore Courses</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Research & Innovation</h3>
-            <p>
-              Explore research opportunities and innovative projects to advance
-              knowledge and create impactful solutions.
-            </p>
-            <a href="#">Explore Research & Innovation</a>
-          </article>
+            <article class="category-card">
+              <h3>Research & Innovation</h3>
+              <p>
+                Explore research opportunities and innovative projects to
+                advance knowledge and create impactful solutions.
+              </p>
+              <a href="#">Explore Research & Innovation</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Arts, Media & Creativity</h3>
-            <p>
-              Discover opportunities in arts, media and creativity to express
-              yourself and build a career in these fields.
-            </p>
-            <a href="#">Explore Arts, Media & Creativity</a>
-          </article>
+            <article class="category-card">
+              <h3>Arts, Media & Creativity</h3>
+              <p>
+                Discover opportunities in arts, media and creativity to express
+                yourself and build a career in these fields.
+              </p>
+              <a href="#">Explore Arts, Media & Creativity</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Gaming & Esports</h3>
-            <p>
-              Join gaming communities, participate in esports tournaments and
-              develop your skills in competitive gaming.
-            </p>
-            <a href="#">Explore Gaming & Esports</a>
-          </article>
+            <article class="category-card">
+              <h3>Gaming & Esports</h3>
+              <p>
+                Join gaming communities, participate in esports tournaments and
+                develop your skills in competitive gaming.
+              </p>
+              <a href="#">Explore Gaming & Esports</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Volunteering & Social Impact</h3>
-            <p>
-              Give back to your community by volunteering your time and skills.
-            </p>
-            <a href="#">Explore Volunteer Opportunities</a>
-          </article>
+            <article class="category-card">
+              <h3>Volunteering & Social Impact</h3>
+              <p>
+                Give back to your community by volunteering your time and
+                skills.
+              </p>
+              <a href="#">Explore Volunteer Opportunities</a>
+            </article>
 
-          <article class="category-card">
-            <h3>Conferences, Events & Networking</h3>
-            <p>
-              Attend conferences and events to learn from experts, network and
-              stay updated on industry trends.
-            </p>
-            <a href="#">Explore Conferences</a>
-          </article>
+            <article class="category-card">
+              <h3>Conferences, Events & Networking</h3>
+              <p>
+                Attend conferences and events to learn from experts, network and
+                stay updated on industry trends.
+              </p>
+              <a href="#">Explore Conferences</a>
+            </article>
+          </div>
         </div>
       </section>
 
       <!-- FEATURED OPPORTUNITIES -->
       <section id="featured-opportunities">
-        <h2>Featured Opportunities</h2>
+        <div class="container">
+          <h2>Featured Opportunities</h2>
 
-        <p>
-          Explore a selection of featured opportunities across different fields,
-          including scholarships, jobs, competitions, esports, hackathons and
-          much more. Discover new possibilities, develop your skills, explore
-          your interests and find opportunities that help you work towards your
-          goals.
-        </p>
+          <p>
+            Explore a selection of featured opportunities across different
+            fields, including scholarships, jobs, competitions, esports,
+            hackathons and much more. Discover new possibilities, develop your
+            skills, explore your interests and find opportunities that help you
+            work towards your goals.
+          </p>
 
-        <div class="opportunity-grid">
-          <article class="opportunity-card">
-            <h3>2027 Global Technology Scholarship</h3>
+          <div class="opportunity-grid">
+            <article class="opportunity-card">
+              <h3>2027 Global Technology Scholarship</h3>
 
-            <p>Global Technology Foundation</p>
+              <p>Global Technology Foundation</p>
 
-            <p>✓ Verified Opportunity</p>
+              <p>✓ Verified Opportunity</p>
 
-            <p>Education & Scholarships</p>
+              <p>Education & Scholarships</p>
 
-            <p>Location: Ghana</p>
+              <p>Location: Ghana</p>
 
-            <p>Deadline: 30 June 2027</p>
+              <p>Deadline: 30 June 2027</p>
 
-            <p>Funding: Fully Funded</p>
+              <p>Funding: Fully Funded</p>
 
-            <p>Application Status: Open</p>
+              <p>Application Status: Open</p>
 
-            <a href="#">View Details</a>
-          </article>
+              <a href="#">View Details</a>
+            </article>
+          </div>
         </div>
       </section>
 
       <!-- CLOSING SOON OPPORTUNITIES -->
       <section id="closing-soon">
-        <h2>Closing Soon Opportunities</h2>
+        <div class="container">
+          <h2>Closing Soon Opportunities</h2>
 
-        <p>
-          Don't miss out! Explore opportunities with approaching deadlines and
-          take the next step towards achieving your goals before applications
-          close.
-        </p>
+          <p>
+            Don't miss out! Explore opportunities with approaching deadlines and
+            take the next step towards achieving your goals before applications
+            close.
+          </p>
 
-        <div class="opportunity-grid">
-          <article class="opportunity-card">
-            <h3>2027 Future Innovators Challenge</h3>
+          <div class="opportunity-grid">
+            <article class="opportunity-card">
+              <h3>2027 Future Innovators Challenge</h3>
 
-            <p>Future Innovators Foundation</p>
+              <p>Future Innovators Foundation</p>
 
-            <p>✓ Verified Opportunity</p>
+              <p>✓ Verified Opportunity</p>
 
-            <p>Competitions & Hackathons</p>
+              <p>Competitions & Hackathons</p>
 
-            <p>Location: Ghana</p>
+              <p>Location: Ghana</p>
 
-            <p>Deadline: 15 December 2026</p>
+              <p>Deadline: 15 December 2026</p>
 
-            <p>Funding: Not Applicable</p>
+              <p>Funding: Not Applicable</p>
 
-            <p>Application Status: Closing Soon</p>
+              <p>Application Status: Closing Soon</p>
 
-            <a href="#">View Details</a>
-          </article>
+              <a href="#">View Details</a>
+            </article>
+          </div>
         </div>
       </section>
 
       <!-- EXPLORE COUNTRIES -->
       <section id="explore-countries">
-        <h2>Explore Opportunities by Country</h2>
+        <div class="container">
+          <h2>Explore Opportunities by Country</h2>
 
-        <p>
-          Discover opportunities from different countries and explore
-          possibilities beyond your borders. Find local, regional and
-          international opportunities that match your ambitions.
-        </p>
+          <p>
+            Discover opportunities from different countries and explore
+            possibilities beyond your borders. Find local, regional and
+            international opportunities that match your ambitions.
+          </p>
 
-        <div class="country-grid">
-          <article class="country-card">
-            <h3>Ghana</h3>
-            <a href="#">Explore Opportunities</a>
-          </article>
+          <div class="country-grid">
+            <article class="country-card">
+              <h3>Ghana</h3>
+              <a href="#">Explore Opportunities</a>
+            </article>
 
-          <article class="country-card">
-            <h3>Nigeria</h3>
-            <a href="#">Explore Opportunities</a>
-          </article>
+            <article class="country-card">
+              <h3>Nigeria</h3>
+              <a href="#">Explore Opportunities</a>
+            </article>
 
-          <article class="country-card">
-            <h3>Kenya</h3>
-            <a href="#">Explore Opportunities</a>
-          </article>
+            <article class="country-card">
+              <h3>Kenya</h3>
+              <a href="#">Explore Opportunities</a>
+            </article>
 
-          <article class="country-card">
-            <h3>South Africa</h3>
-            <a href="#">Explore Opportunities</a>
-          </article>
+            <article class="country-card">
+              <h3>South Africa</h3>
+              <a href="#">Explore Opportunities</a>
+            </article>
 
-          <article class="country-card">
-            <h3>Rwanda</h3>
-            <a href="#">Explore Opportunities</a>
-          </article>
+            <article class="country-card">
+              <h3>Rwanda</h3>
+              <a href="#">Explore Opportunities</a>
+            </article>
 
-          <article class="country-card">
-            <h3>United Kingdom</h3>
-            <a href="#">Explore Opportunities</a>
-          </article>
+            <article class="country-card">
+              <h3>United Kingdom</h3>
+              <a href="#">Explore Opportunities</a>
+            </article>
 
-          <article class="country-card">
-            <h3>United States</h3>
-            <a href="#">Explore Opportunities</a>
-          </article>
+            <article class="country-card">
+              <h3>United States</h3>
+              <a href="#">Explore Opportunities</a>
+            </article>
 
-          <article class="country-card">
-            <h3>Online / Worldwide</h3>
-            <a href="#">Explore Opportunities</a>
-          </article>
+            <article class="country-card">
+              <h3>Online / Worldwide</h3>
+              <a href="#">Explore Opportunities</a>
+            </article>
+          </div>
         </div>
       </section>
 
       <!-- PERSONALIZED OPPORTUNITIES -->
       <section id="personalized-opportunities">
-        <h2>Opportunities Matched to You</h2>
+        <div class="container">
+          <h2>Opportunities Matched to You</h2>
 
-        <p>
-          Discover opportunities that align with your interests, skills,
-          ambitions and career goals. Find possibilities that match your
-          journey.
-        </p>
+          <p>
+            Discover opportunities that align with your interests, skills,
+            ambitions and career goals. Find possibilities that match your
+            journey.
+          </p>
 
-        <div class="opportunity-grid">
-          <article class="opportunity-card">
-            <h3>Discover Opportunities for You</h3>
+          <div class="opportunity-grid">
+            <article class="opportunity-card">
+              <h3>Discover Opportunities for You</h3>
 
-            <p>
-              Explore opportunities that match your interests and ambitions.
-            </p>
+              <p>
+                Explore opportunities that match your interests and ambitions.
+              </p>
 
-            <a href="#search-opportunity">Explore Opportunities</a>
-          </article>
+              <a href="#search-opportunity">Explore Opportunities</a>
+            </article>
+          </div>
         </div>
       </section>
 
       <!-- ORGANIZATIONS -->
       <section id="for-organizations">
-        <h2>For Organizations</h2>
+        <div class="container">
+          <h2>For Organizations</h2>
 
-        <p>
-          Connect with talented individuals and reach people looking for
-          opportunities. Share your scholarships, internships, jobs,
-          competitions, programmes and other opportunities with the PROXIMITY
-          community.
-        </p>
+          <p>
+            Connect with talented individuals and reach people looking for
+            opportunities. Share your scholarships, internships, jobs,
+            competitions, programmes and other opportunities with the PROXIMITY
+            community.
+          </p>
 
-        <div class="organization-content">
-          <article class="organization-card">
-            <h3>Share an Opportunity</h3>
+          <div class="organization-content">
+            <article class="organization-card">
+              <h3>Share an Opportunity</h3>
 
-            <p>
-              Publish opportunities and connect with people who have the skills,
-              interests and ambitions your organization is looking for.
-            </p>
+              <p>
+                Publish opportunities and connect with people who have the
+                skills, interests and ambitions your organization is looking
+                for.
+              </p>
 
-            <a href="#">Submit an Opportunity</a>
-          </article>
+              <a href="#">Submit an Opportunity</a>
+            </article>
 
-          <article class="organization-card">
-            <h3>Reach New Talent</h3>
+            <article class="organization-card">
+              <h3>Reach New Talent</h3>
 
-            <p>
-              Increase the visibility of your programmes and connect with
-              potential applicants from different backgrounds and locations.
-            </p>
+              <p>
+                Increase the visibility of your programmes and connect with
+                potential applicants from different backgrounds and locations.
+              </p>
 
-            <a href="#">Learn More</a>
-          </article>
+              <a href="#">Learn More</a>
+            </article>
+          </div>
         </div>
       </section>
     </main>
